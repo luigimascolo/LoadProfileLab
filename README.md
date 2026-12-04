@@ -1,6 +1,6 @@
-# Analisi Consumi 
+# Analisi Consumi e.d
 
-Script per trasformare estrazioni mensili CSV Enel in report Excel e PDF con:
+Script per trasformare estrazioni mensili CSV e.d in report Excel e PDF con:
 
 1. **Profili kW** – un profilo per giorno, con potenza media per intervallo di 15 minuti.
 2. **Statistiche** – media, quantile 5%, quantile 95%, minimo, massimo e numero di valori per ciascun intervallo.
@@ -124,7 +124,7 @@ Il CSV contiene energia in kWh per intervallo di 15 minuti. La potenza media del
 
 I valori con virgola decimale vengono interpretati correttamente.
 
-L'export Enel può aggiungere un `;` finale a ogni riga dati, producendo un
+L'export e.d può aggiungere un `;` finale a ogni riga dati, producendo un
 campo vuoto oltre ai 97 campi dell'intestazione. Il parser rimuove soltanto
 questo campo terminale vuoto; qualsiasi altra differenza nel numero di campi
 viene segnalata con il numero della riga CSV.
