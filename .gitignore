@@ -1,0 +1,26 @@
+# Ambiente Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Output generati
+output/
+*_analisi.xlsx
+*.pdf
+
+# Dati personali
+data/raw/
+data/processed/
+*.csv
+
+# File temporanei e di sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Credenziali e configurazioni locali
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
