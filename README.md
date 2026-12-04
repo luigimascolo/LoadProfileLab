@@ -1,4 +1,4 @@
-# Analisi Consumi Enel
+# Analisi Consumi 
 
 Script per trasformare estrazioni mensili CSV Enel in report Excel e PDF con:
 
